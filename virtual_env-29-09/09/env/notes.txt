@@ -1,0 +1,156 @@
+pip - python install package
+activate.bat
+
+
+Django dependent packages-
+
+asgiref (asynchronus, gateway interface)
+Django
+sqlparse (database)
+tzdata (timezone)
+
+
+ python -m django --version
+   3 cd scripts
+   4 ./activate
+   5 cd ../..
+   6 python -m django --version
+   7 django-admin startproject <DjangoPro>
+   8 django-admin startproject DjangoPro
+
+
+   manage.py- utility tool (mind or heart of django)
+
+   __init__.py file inside the internal folder is responsible for converting any folder to package
+    
+    collection of packages make an library
+
+    asgi.py - server
+    (asynchronous server gateway interface - deals with multiple request at a time example- railway enquiry bhot sarelog ek sath puchte h)
+    (used for live streaming)
+
+      & (responsible for converting the system into server both are same )
+
+    wsgi.py - server (by-default) 
+    (web server gateway interface works at single rquest at a time example- bank queue koi ek ka hi kam hoga)
+
+django documentation- https://docs.djangoproject.com/en/5.2/releases/
+
+2 python -m django --version
+   3 cd scripts
+   4 ./activate
+   5 cd ../..
+   6 python -m django --version
+   7 django-admin startproject <DjangoPro>
+   8 django-admin startproject DjangoPro
+   9 history
+  10 cd .\DjangoPro\
+  11 py .\manage.py runserver
+  12 python manage.py migrate
+  13 py .\manage.py runserver
+
+
+  manage.py - utility tool
+
+  djangoapp
+
+  object relational mapper (orm)- converts python code into query
+
+  models.py- python code(table related)
+                 
+              py manage.py makemigration
+
+              (orm query) 
+
+              py manage.py migrate 
+
+              db table created
+
+migrations folder inside app holds query files
+
+apps.py - this file is configuration file of app and project
+
+admins .py- register your model to admin 
+
+tests.py- testing purpose task (not for developers)
+
+views.py- to perform any logic
+
+ Id CommandLine
+  -- -----------
+   1 try { . "c:\Users\HP\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\workbench\contrib\terminal\com... 
+   2 cd scripts
+   3 ./activate
+   4 cd ../..
+   5 cd .\DjangoPro\
+   6 py .\manage.py runserver
+   7 py .\manage.py help
+   8 py .\manage.py startapp DjangoApp
+   9 py .\manage.py runserver
+
+
+(env) PS C:\Users\HP\OneDrive\Desktop\Django\virtual_env-29-09\09\DjangoPro> py .\manage.py runserver
+from manage.py
+from settings.py
+from manage.py
+from settings.py
+Watching for file changes with StatReloader
+Performing system checks...
+
+from urls.py
+System check identified no issues (0 silenced).
+from wsgi.py
+October 03, 2025 - 17:11:07
+Django version 5.2.6, using settings 'DjangoPro.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+
+
+model view template (mvt)
+
+m-models.py
+v- views.py
+t-templates/ folder
+
+wsgi/asgi.py
+|
+manage.py
+|
+settigs.py
+|
+urls.py
+|
+views.py <-> models.py
+          \templates/
+|
+wsgi
+
+wsgi(browser)
+req|  | res
+
+settings.py <-> urls.py <-> views.py 
+                             /    \
+                        models.py   templates
+
+      add this path in urls.py-
+
+      
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('home/', views.home, name='home'),
+
+]
+
+and make a new file views.py in inner project
+
+def home (request):
+    pass
+
+
+to open dbsqlite3 we need to install an extension that is sqlite viewer after installation you can see the table and data filled by django
+
+
+http://127.0.0.1:8000/home/

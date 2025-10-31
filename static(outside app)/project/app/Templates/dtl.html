@@ -1,0 +1,32 @@
+{{ name|capfirst }} <br>
+{{ branch|upper }} <br>
+{{ age|add:"10" }} <br>
+
+<hr>
+
+{% for i in name %}
+    {{ i }} <br>
+{% endfor %}
+
+
+{% for i in name %}
+   {{forloop.counter}} {{ i }} <br>
+{% endfor %}
+
+{% for i in l %}
+   {{forloop.counter}} {{ i }} <br>
+{% endfor %}
+
+{% for i in l %}
+   {{forloop.revcounter}} {{ i }} <br>
+{% endfor %}
+
+{% if name %}
+Welcome{{name}}
+{% else %}
+Welcome Guest
+{% endif %} <br>
+
+{% with x=age %}
+{{x|add:"20"}}
+{% endwith %}
